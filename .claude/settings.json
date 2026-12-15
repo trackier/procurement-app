@@ -1,0 +1,14 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-kit": {
+      "source": {
+        "source": "github",
+        "repo": "trackier/claude-kit"
+      },
+      "autoUpdate": true
+    }
+  },
+  "enabledPlugins": {
+    "trk@claude-kit": true
+  }
+}
